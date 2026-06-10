@@ -1,0 +1,135 @@
+
+<style>
+.section { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; margin-bottom: 12px; }
+.section-title { font-size: 13px; font-weight: 500; color: var(--color-text-secondary); text-transform: uppercase; letter-spacing: .04em; margin: 0 0 12px; }
+.badge { display: inline-block; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+.badge-ok { background: var(--color-background-success); color: var(--color-text-success); }
+.badge-warn { background: var(--color-background-warning); color: var(--color-text-warning); }
+.badge-info { background: var(--color-background-info); color: var(--color-text-info); }
+.badge-danger { background: var(--color-background-danger); color: var(--color-text-danger); }
+.row { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 14px; }
+.row:last-child { margin-bottom: 0; }
+.icon { font-size: 16px; color: var(--color-text-secondary); flex-shrink: 0; margin-top: 1px; }
+.timeline { display: flex; flex-direction: column; gap: 0; }
+.tl-item { display: flex; gap: 12px; align-items: flex-start; padding-bottom: 12px; position: relative; }
+.tl-item:not(:last-child)::before { content: ''; position: absolute; left: 7px; top: 18px; width: 1px; height: calc(100% - 6px); background: var(--color-border-tertiary); }
+.tl-dot { width: 15px; height: 15px; border-radius: 50%; flex-shrink: 0; margin-top: 3px; border: 0.5px solid var(--color-border-secondary); }
+.tl-dot-active { background: var(--color-background-info); border-color: var(--color-border-info); }
+.tl-dot-future { background: var(--color-background-secondary); }
+.tl-text { flex: 1; }
+.tl-date { font-size: 12px; color: var(--color-text-secondary); }
+.tl-label { font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.chip { background: var(--color-background-secondary); border: 0.5px solid var(--color-border-tertiary); border-radius: 6px; padding: 6px 10px; font-size: 13px; display: flex; align-items: center; gap: 6px; }
+.highlight-box { background: var(--color-background-warning); border: 0.5px solid var(--color-border-warning); border-radius: var(--border-radius-md); padding: 10px 12px; font-size: 13px; color: var(--color-text-warning); margin-top: 10px; }
+.block-title { font-size: 15px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 4px; }
+h2.page-title { font-size: 18px; font-weight: 500; margin: 0 0 16px; }
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.divider { border: none; border-top: 0.5px solid var(--color-border-tertiary); margin: 10px 0; }
+</style>
+
+<h2 class="sr-only">Guia de submissão — Edital iCS nº 05/2026</h2>
+<h2 class="page-title"><i class="ti ti-file-description" aria-hidden="true" style="font-size:20px;vertical-align:-3px;margin-right:6px;"></i>Edital iCS nº 05/2026 — guia de submissão</h2>
+
+<!-- CRONOGRAMA -->
+<div class="section">
+  <p class="section-title"><i class="ti ti-calendar" aria-hidden="true"></i> Cronograma</p>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-active"></div>
+      <div class="tl-text"><div class="tl-label">Abertura do edital</div><div class="tl-date">01 jun 2026 — <strong style="color:var(--color-text-success)">aberto agora</strong></div></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-active"></div>
+      <div class="tl-text"><div class="tl-label">Prazo de dúvidas (1ª etapa)</div><div class="tl-date">até 25 jun 2026 · edital@climaesociedade.org · assunto: "Edital 05"</div></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-future"></div>
+      <div class="tl-text"><div class="tl-label">🔴 Prazo de inscrição (1ª etapa)</div><div class="tl-date">01 jul 2026, até 16h · via https://ics.fluxx.io/apply/ed05</div></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-future"></div>
+      <div class="tl-text"><div class="tl-label">Divulgação dos pré-selecionados</div><div class="tl-date">11 ago 2026</div></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-future"></div>
+      <div class="tl-text"><div class="tl-label">Prazo de dúvidas (2ª etapa)</div><div class="tl-date">até 07 set 2026</div></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot tl-dot-future"></div>
+      <div class="tl-text"><div class="tl-label">Envio das propostas completas (2ª etapa)</div><div class="tl-date">11 set 2026</div></div>
+    </div>
+    <div class="tl-item" style="padding-bottom:0">
+      <div class="tl-dot tl-dot-future"></div>
+      <div class="tl-text"><div class="tl-label">Publicação dos aprovados</div><div class="tl-date">14 out 2026</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- RECURSOS -->
+<div class="section">
+  <p class="section-title"><i class="ti ti-coin" aria-hidden="true"></i> Recursos disponíveis</p>
+  <div class="grid2">
+    <div class="chip"><i class="ti ti-building-bank" aria-hidden="true"></i><div><div style="font-size:12px;color:var(--color-text-secondary)">Total do edital</div><div style="font-weight:500">R$ 4 milhões</div></div></div>
+    <div class="chip"><i class="ti ti-arrows-left-right" aria-hidden="true"></i><div><div style="font-size:12px;color:var(--color-text-secondary)">Faixa por projeto</div><div style="font-weight:500">R$ 200 mil – R$ 700 mil</div></div></div>
+    <div class="chip"><i class="ti ti-clock" aria-hidden="true"></i><div><div style="font-size:12px;color:var(--color-text-secondary)">Execução</div><div style="font-weight:500">Até 18 meses + 1 relatório</div></div></div>
+    <div class="chip"><i class="ti ti-gift" aria-hidden="true"></i><div><div style="font-size:12px;color:var(--color-text-secondary)">Modalidade</div><div style="font-weight:500">Doação (não reembolsável)</div></div></div>
+  </div>
+</div>
+
+<!-- ELEGIBILIDADE -->
+<div class="section">
+  <p class="section-title"><i class="ti ti-check" aria-hidden="true"></i> Quem pode se inscrever</p>
+  <div class="row"><i class="ti ti-circle-check icon" style="color:var(--color-text-success)"></i><div><span class="badge badge-ok">Elegível</span> Organizações da Sociedade Civil e Associações Comunitárias com CNPJ ativo</div></div>
+  <div class="row"><i class="ti ti-info-circle icon" style="color:var(--color-text-info)"></i><div><span class="badge badge-info">Parceira</span> Universidades e instituições de pesquisa: só como parceiras técnicas, não como proponentes</div></div>
+  <div class="row"><i class="ti ti-x icon" style="color:var(--color-text-danger)"></i><div><span class="badge badge-danger">Vedado</span> Empresas com fins lucrativos, órgãos públicos, fundações públicas, igrejas, cooperativas, partidos políticos</div></div>
+  <hr class="divider">
+  <p class="block-title" style="font-size:14px">Estados elegíveis para as comunidades</p>
+  <div class="tag-row">
+    <span class="chip" style="font-size:12px"><i class="ti ti-map-pin" aria-hidden="true"></i>Alagoas</span>
+    <span class="chip" style="font-size:12px"><i class="ti ti-map-pin" aria-hidden="true"></i>Bahia</span>
+    <span class="chip" style="font-size:12px"><i class="ti ti-map-pin" aria-hidden="true"></i>Ceará</span>
+    <span class="chip" style="font-size:12px"><i class="ti ti-map-pin" aria-hidden="true"></i>Minas Gerais</span>
+    <span class="chip" style="font-size:12px"><i class="ti ti-map-pin" aria-hidden="true"></i>Pará</span>
+    <span class="chip" style="font-size:12px"><i class="ti ti-map-pin" aria-hidden="true"></i>Paraíba</span>
+    <span class="chip" style="font-size:12px"><i class="ti ti-map-pin" aria-hidden="true"></i>Pernambuco</span>
+  </div>
+</div>
+
+<!-- ETAPAS DE SELEÇÃO -->
+<div class="section">
+  <p class="section-title"><i class="ti ti-list-check" aria-hidden="true"></i> Etapas de seleção</p>
+  <div class="row"><i class="ti ti-number-1 icon" style="color:var(--color-text-info)"></i><div><strong>1ª etapa — Formulário online</strong><br><span style="font-size:13px;color:var(--color-text-secondary)">Preencher o formulário em ics.fluxx.io/apply/ed05. Nenhum documento anexo necessário. Até 20 propostas avançam.</span></div></div>
+  <div class="row"><i class="ti ti-number-2 icon" style="color:var(--color-text-info)"></i><div><strong>2ª etapa — Proposta completa + documentos</strong><br><span style="font-size:13px;color:var(--color-text-secondary)">Apenas quem for convidado. Exige estatuto, CNPJ, ata da diretoria, demonstrativos contábeis, planilha orçamentária, planilha de entregas e cartas das comunidades.</span></div></div>
+  <div class="highlight-box"><i class="ti ti-alert-triangle" aria-hidden="true" style="margin-right:4px"></i><strong>Atenção:</strong> organização com pendências no iCS pode participar da 1ª etapa, mas deve regularizar antes de avançar para a 2ª.</div>
+</div>
+
+<!-- COMUNIDADES -->
+<div class="section">
+  <p class="section-title"><i class="ti ti-users" aria-hidden="true"></i> Comunidades elegíveis</p>
+  <div class="grid2">
+    <div class="chip"><i class="ti ti-tree" aria-hidden="true"></i> Indígenas</div>
+    <div class="chip"><i class="ti ti-home-2" aria-hidden="true"></i> Quilombolas</div>
+    <div class="chip"><i class="ti ti-plant" aria-hidden="true"></i> Rurais</div>
+    <div class="chip"><i class="ti ti-building-community" aria-hidden="true"></i> Urbanas periféricas</div>
+    <div class="chip"><i class="ti ti-wave-sine" aria-hidden="true"></i> Costeiras</div>
+  </div>
+  <p style="font-size:13px;color:var(--color-text-secondary);margin:10px 0 0">Devem apresentar vulnerabilidade socioeconômica e climática. Impactos aceitos: ondas de calor, secas, inundações, deslizamentos e incêndios florestais.</p>
+</div>
+
+<!-- REGRAS FINANCEIRAS -->
+<div class="section">
+  <p class="section-title"><i class="ti ti-credit-card" aria-hidden="true"></i> Regras financeiras importantes</p>
+  <div class="row"><i class="ti ti-building-bank icon"></i><div>Conta bancária deve ser de <strong>pessoa jurídica</strong> (CNPJ da organização ou da org. financeira indicada)</div></div>
+  <div class="row"><i class="ti ti-x icon" style="color:var(--color-text-danger)"></i><div>Proibido sacar o recurso integralmente ou transferir para contas pessoais dos dirigentes</div></div>
+  <div class="row"><i class="ti ti-check icon" style="color:var(--color-text-success)"></i><div>Não é preciso abrir conta específica para o projeto</div></div>
+  <div class="row"><i class="ti ti-percentage icon"></i><div>Despesas administrativas limitadas a <strong>15%</strong> do valor; taxa da org. financeira limitada a <strong>10%</strong></div></div>
+  <div class="row"><i class="ti ti-refresh icon"></i><div>2ª parcela só liberada após aprovação do 1º relatório intermediário e uso de ≥ 70% da parcela anterior</div></div>
+</div>
+
+<!-- BOTÃO DE CONTATO -->
+<div style="text-align:center;margin-top:4px">
+  <button onclick="sendPrompt('Quero mais detalhes sobre os critérios de avaliação do Edital iCS 05/2026')" style="font-size:13px">Ver critérios de avaliação ↗</button>
+  &nbsp;
+  <button onclick="sendPrompt('Quais documentos preciso preparar para a segunda etapa do Edital iCS 05/2026?')" style="font-size:13px">Checklist de documentos ↗</button>
+</div>
